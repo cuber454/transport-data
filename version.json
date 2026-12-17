@@ -1,90 +1,90 @@
 {
-  "version": "2026-12-01",
-  "builtAt": "2026-12-01T02:01:47.777Z",
+  "version": "2026-12-17",
+  "builtAt": "2026-12-17T17:09:44.238Z",
   "files": {
     "base.json": {
-      "size": 816434,
-      "sha256": "add0b5269a5c4a178f286d38611e55eed86b1d6a241fff1390718a2a20a49792"
+      "size": 819927,
+      "sha256": "cd52827c4b99157d28ae514a2b9f4ec5547ff786fc63d8e60356db0ed6c50388"
     },
     "suburban.json": {
       "size": 45055,
-      "sha256": "ca975ae907f85e1003aabcc689209e1cf979daa97e64114b8813c83357ed2b10"
+      "sha256": "7135410f2e9f77313cfcb738d49155d20d77061340daeb7a5d41c7c7803ff35a"
     },
     "extras.json": {
       "size": 1322601,
       "sha256": "d3a06ad0178deffa2a5e4516038cf018252749a3e4279f2b1c8fd5da35e8cf73"
     },
     "metro.json": {
-      "size": 39107,
-      "sha256": "f82c7349b9268171160180982a318affa48a162ea052b920eed932830ad178fe"
+      "size": 39116,
+      "sha256": "f29c3affd815958f9098a97c7c58fe45c7825afa3b6b5526f7d10841cde75489"
     },
     "addresses.json": {
       "size": 3777766,
       "sha256": "cb23ff7688749430bb30635b1321d3e82042708efe33602a55c1da5840e0a22a"
     },
     "schedules/00.json": {
-      "size": 350063,
-      "sha256": "ac30692126a593c2c29e476e95010233bfb561903b864ab8757b14f37a834148"
+      "size": 348731,
+      "sha256": "102ae017a2ed7a8654e346e58b25c280b00c3dcf82a75db2e8dc97d4786b97cb"
     },
     "schedules/01.json": {
-      "size": 381696,
-      "sha256": "cc7a3b9e8cddcaf5b6e8cf43b01f0b602be69c1148b314530b76e04d6c905ff9"
+      "size": 384844,
+      "sha256": "b40b441301bdcd7e9047fd48ee6da2ed00346911e5b651f12ec4673ec983eecc"
     },
     "schedules/02.json": {
-      "size": 348473,
-      "sha256": "c18405f1b9239c3985cb433a7c1b8af2561b60d8ae589374adf4055095eccf61"
+      "size": 353654,
+      "sha256": "4b01c51cba6dfee337e09ce264e4e676dc58e5ef2ff6d9959b4bfc96517b0e42"
     },
     "schedules/03.json": {
-      "size": 377624,
-      "sha256": "bfac52c330be1fdcb283e24dd9796b9ff22ecea9231a0be776e93f29b74d54ce"
+      "size": 380683,
+      "sha256": "7c5ad7772835b1c0e9787d4660653a380b601f2585fcdce619752eb1d55da9bf"
     },
     "schedules/04.json": {
-      "size": 398783,
-      "sha256": "45d15729208d47cd66e4ff409b8591ba94e567d844d9a9bc047351b6e0f4dbee"
+      "size": 400800,
+      "sha256": "f8b36960c2da6b9f14b33367e018576a4d5f93d7e309c2996a7856a46ad26289"
     },
     "schedules/05.json": {
-      "size": 397753,
-      "sha256": "48e97b14f2ee48903f77a2e441605393e437466f010a618af3bb9ae8364349fd"
+      "size": 398749,
+      "sha256": "5873d043dd0906b28b66672db3f0edfcbeb9ea25e9428b76ac8e49d53ddc54ba"
     },
     "schedules/06.json": {
-      "size": 380093,
-      "sha256": "2df350f1e00ea2ea5d1a8c0f6df9fde10cf31b5d0120f0b836f5ce3f8635c9c8"
+      "size": 384239,
+      "sha256": "8150b0cc599f2e61443d3b3e706b478d1576f429593fab3345ef1ff484d1a613"
     },
     "schedules/07.json": {
-      "size": 362578,
-      "sha256": "bd836ea112ca28489db91dc50fabd35768192f6b02d43a678c5f135419455091"
+      "size": 368048,
+      "sha256": "9abcdd973f85f2d2704baf4a96736d0030f3b9b445a270613da18234df65f2b3"
     },
     "schedules/08.json": {
-      "size": 364013,
-      "sha256": "8850043c99707cf8bd98af6207f839f988ceed2846f3e42f4843abfde604e967"
+      "size": 365595,
+      "sha256": "3fb924d58410a11e1dec7d2c6d2417749d837db3c9842687a6874d9866b3c0be"
     },
     "schedules/09.json": {
-      "size": 384648,
-      "sha256": "b0f741c7ff935d204e4f4b44075e77f8a12fac7832e306659f426990590c6f04"
+      "size": 392735,
+      "sha256": "215d81cfaeed259dfec0d66f569896d3e7976d8301afa34f0c8f6f04a693ca3f"
     },
     "schedules/10.json": {
-      "size": 376915,
-      "sha256": "5ff881e44a37e3fb0f9ff10ac0254f2914588105f1e053273d945f1f256497d0"
+      "size": 384026,
+      "sha256": "197c58aba10ddee9a50b73885590742c1a113cc2429dea6dd94b798bd28258b7"
     },
     "schedules/11.json": {
-      "size": 387038,
-      "sha256": "f0655b7b7d43b269a25a20a9acd7f47ceb182760eafcc364aa7c2a9a2bbe14c1"
+      "size": 392376,
+      "sha256": "b319c2bdfa960c1c74cec80c3c9decbc84b9bf062c79c4c3ac5305b4fe704120"
     },
     "schedules/12.json": {
-      "size": 400545,
-      "sha256": "f90822ffd6e2d5122ad78d550ff28d9fbab34745fdd09019ecad5220bae860d7"
+      "size": 403602,
+      "sha256": "0be6c3b1dc71443bc4687db222dcdf76ed5f052408725a979b7aa02dd137704f"
     },
     "schedules/13.json": {
-      "size": 340726,
-      "sha256": "8720cefec840a7e5b23166a8eb280919a763f019abf70765fb4b43555c644a62"
+      "size": 342903,
+      "sha256": "3b36ea80d4d059d2fa6cf036fb10627a68c3677eba59753a37e6759a3c98861b"
     },
     "schedules/14.json": {
-      "size": 338989,
-      "sha256": "923b6b5fe56139fc7c0ab8d2d774e2dae1eb1e5c561d3de1986da650d2ef12bc"
+      "size": 339992,
+      "sha256": "2141148abcf227a032201f2e66f7e10086803b7547d76049e75180a37da9f57f"
     },
     "schedules/15.json": {
-      "size": 379835,
-      "sha256": "255df4ccef9efab0e43d7dd4fd92e67114ed24e6a2bc0faffb4eff6052a53be6"
+      "size": 382232,
+      "sha256": "e8db61a14657dfdee8de098b95e511d0c1c1074ac72a71dffe57f97732e9046f"
     }
   },
   "app": {
