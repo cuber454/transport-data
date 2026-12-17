@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-17",
+ "updated": "2026-12-17",
  "sources": [
   "OpenStreetMap, ODbL",
   "Минский метрополитен: часы работы и интервалы"
@@ -936,6 +936,16 @@
      "minutes": 1
     },
     {
+     "stop": -1483632850,
+     "metres": 141,
+     "minutes": 2
+    },
+    {
+     "stop": 3084002,
+     "metres": 161,
+     "minutes": 2
+    },
+    {
      "stop": 1594,
      "metres": 194,
      "minutes": 3
@@ -944,16 +954,6 @@
      "stop": 4913837,
      "metres": 201,
      "minutes": 3
-    },
-    {
-     "stop": 1719,
-     "metres": 204,
-     "minutes": 3
-    },
-    {
-     "stop": 40098,
-     "metres": 288,
-     "minutes": 4
     }
    ]
   },
