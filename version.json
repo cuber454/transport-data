@@ -1,14 +1,14 @@
 {
-  "version": "2026-11-18",
-  "builtAt": "2026-11-17T22:40:59.826Z",
+  "version": "2026-12-01",
+  "builtAt": "2026-12-01T02:01:47.777Z",
   "files": {
     "base.json": {
-      "size": 880066,
-      "sha256": "4fae482db484d2e73689eaef2506491f77df0d1dfa9194f5769be403d83d7f47"
+      "size": 816434,
+      "sha256": "add0b5269a5c4a178f286d38611e55eed86b1d6a241fff1390718a2a20a49792"
     },
     "suburban.json": {
-      "size": 45043,
-      "sha256": "08bb6d2a1e15e332717fe8e69fa60776bf69f2a2b19dd0d0450df48f4b544961"
+      "size": 45055,
+      "sha256": "ca975ae907f85e1003aabcc689209e1cf979daa97e64114b8813c83357ed2b10"
     },
     "extras.json": {
       "size": 1322601,
@@ -16,84 +16,84 @@
     },
     "metro.json": {
       "size": 39107,
-      "sha256": "ec1b6a853e3d9378957c781c5718592f9ba3ae4ca05debf88301e92346495d46"
+      "sha256": "f82c7349b9268171160180982a318affa48a162ea052b920eed932830ad178fe"
     },
     "addresses.json": {
       "size": 3777766,
       "sha256": "cb23ff7688749430bb30635b1321d3e82042708efe33602a55c1da5840e0a22a"
     },
     "schedules/00.json": {
-      "size": 349917,
-      "sha256": "9d139fc91238b0d9b001e7924ef38795418f2d9a8160e5eeb2748e1f5ba20027"
+      "size": 350063,
+      "sha256": "ac30692126a593c2c29e476e95010233bfb561903b864ab8757b14f37a834148"
     },
     "schedules/01.json": {
-      "size": 380706,
-      "sha256": "0511e8d9e72e9a2348d228c96dc97d90345778390ee98db8c48beaf1aa078788"
+      "size": 381696,
+      "sha256": "cc7a3b9e8cddcaf5b6e8cf43b01f0b602be69c1148b314530b76e04d6c905ff9"
     },
     "schedules/02.json": {
-      "size": 350314,
-      "sha256": "00dcf3e597eda898ebb396779bba849a49853a5e096017c595f50c9cc96216e8"
+      "size": 348473,
+      "sha256": "c18405f1b9239c3985cb433a7c1b8af2561b60d8ae589374adf4055095eccf61"
     },
     "schedules/03.json": {
-      "size": 379749,
-      "sha256": "3b890496780a110c160d3b5aad91aa1eb852cf580ca4b1ec2030097af4a90fb3"
+      "size": 377624,
+      "sha256": "bfac52c330be1fdcb283e24dd9796b9ff22ecea9231a0be776e93f29b74d54ce"
     },
     "schedules/04.json": {
-      "size": 397660,
-      "sha256": "614e4578eec5a8e2dd7b669e8cd4244dca323aee941ade32fdcda302d0d676d2"
+      "size": 398783,
+      "sha256": "45d15729208d47cd66e4ff409b8591ba94e567d844d9a9bc047351b6e0f4dbee"
     },
     "schedules/05.json": {
-      "size": 398284,
-      "sha256": "1410c989904786ed56c37e1a3d2777b2ad18b693e2ced9c019e72fe5773ece3f"
+      "size": 397753,
+      "sha256": "48e97b14f2ee48903f77a2e441605393e437466f010a618af3bb9ae8364349fd"
     },
     "schedules/06.json": {
-      "size": 381191,
-      "sha256": "7d6c332c05367d749a0f2c2c4eefa36c340130147f18af8ccf201269d57b5ce7"
+      "size": 380093,
+      "sha256": "2df350f1e00ea2ea5d1a8c0f6df9fde10cf31b5d0120f0b836f5ce3f8635c9c8"
     },
     "schedules/07.json": {
-      "size": 363598,
-      "sha256": "70c190609f1686f5f80e4b772a143b43c8d9c83a8bd609f024f163b885d844d4"
+      "size": 362578,
+      "sha256": "bd836ea112ca28489db91dc50fabd35768192f6b02d43a678c5f135419455091"
     },
     "schedules/08.json": {
-      "size": 364718,
-      "sha256": "49169624bd899653b9407ce1c2fe5896e43acf7f1d23a4db42127be6a3f9ae35"
+      "size": 364013,
+      "sha256": "8850043c99707cf8bd98af6207f839f988ceed2846f3e42f4843abfde604e967"
     },
     "schedules/09.json": {
-      "size": 385811,
-      "sha256": "a6bd58c6232878668186b1cb4339cc69788a4842b1adac2806afffbe019ae3a2"
+      "size": 384648,
+      "sha256": "b0f741c7ff935d204e4f4b44075e77f8a12fac7832e306659f426990590c6f04"
     },
     "schedules/10.json": {
-      "size": 379194,
-      "sha256": "320428421534328690d6510d433ba7cdba8c2c312af38c5d6ab07946f516e79a"
+      "size": 376915,
+      "sha256": "5ff881e44a37e3fb0f9ff10ac0254f2914588105f1e053273d945f1f256497d0"
     },
     "schedules/11.json": {
-      "size": 388758,
-      "sha256": "1fe286ce73ddf017f526964d9b366b572bb7311e48457880bfb9935672d7e86f"
+      "size": 387038,
+      "sha256": "f0655b7b7d43b269a25a20a9acd7f47ceb182760eafcc364aa7c2a9a2bbe14c1"
     },
     "schedules/12.json": {
-      "size": 399934,
-      "sha256": "abd65ed41362a4c1a0c82ad52158c97064171b3a42c4fd5e512b8b497aa8d14b"
+      "size": 400545,
+      "sha256": "f90822ffd6e2d5122ad78d550ff28d9fbab34745fdd09019ecad5220bae860d7"
     },
     "schedules/13.json": {
-      "size": 341471,
-      "sha256": "8424ae3fae05516793dbe52695e91a6491338ed9c2ddeb98f160fa0698c23a9b"
+      "size": 340726,
+      "sha256": "8720cefec840a7e5b23166a8eb280919a763f019abf70765fb4b43555c644a62"
     },
     "schedules/14.json": {
-      "size": 338598,
-      "sha256": "5dafa0abab29a4b8095bdf18529813eba559561d204ae888e75ca14054cfedd1"
+      "size": 338989,
+      "sha256": "923b6b5fe56139fc7c0ab8d2d774e2dae1eb1e5c561d3de1986da650d2ef12bc"
     },
     "schedules/15.json": {
-      "size": 379872,
-      "sha256": "5b97ab9f4f64b5a6a5ebac4e23f921c755648762f9c68ffccd549ea2b35eb7f4"
+      "size": 379835,
+      "sha256": "255df4ccef9efab0e43d7dd4fd92e67114ed24e6a2bc0faffb4eff6052a53be6"
     }
   },
   "app": {
-    "versionCode": 10,
-    "versionName": "0.10",
-    "apk": "https://github.com/cuber454/transport-data/releases/download/v0.10/transport-0.10.apk",
-    "size": 11717098,
-    "sha256": "f83bb678d49f015fce7cb7b9c0be8a2499c608ff700fe374d0ae585c558b18b2",
-    "notes": "выход - всплывающим окошком; журнал работы в настройках: чистить и отправлять автору; экран маршрута: сердечко, тап по остановке - её расписание, конечная без двоения; ушедшие времена одной свёрнутой строкой; табло само спрашивает местоположение; запуск вдали от базы - список остановок, а не домашнее табло",
-    "publishedAt": "2026-11-24T14:26:40.047Z"
+    "versionCode": 11,
+    "versionName": "0.11",
+    "apk": "https://github.com/cuber454/transport-data/releases/download/v0.11/transport-0.11.apk",
+    "size": 11777054,
+    "sha256": "d068b13e6fad62bc228ac0241e5e2890ce3890ab0a0a74c3257ac1d99a72f1dc",
+    "notes": "день и 'как доехать' одной простынёй с выбором дня; поездка на экране маршрута; объявлялка говорит свою сторону дороги, не встречную; 'моя остановка' вверху; дальний просмотр не перекидывает; починены падения",
+    "publishedAt": "2026-12-17T16:58:23.333Z"
   }
 }
